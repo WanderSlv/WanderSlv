@@ -1,8 +1,10 @@
 <div align="center">
   <!-- Banner animado Dracula -->
   <a href="https://wanderslv.github.io/portifolio/" target="_blank">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=282a36&height=220&section=header&text=Wander%20Silva&fontSize=42&fontColor=bd93f9&fontAlignY=38&desc=Solu%C3%A7%C3%B5es%20%26%20Automa%C3%A7%C3%B5es%20com%20IA%20%7C%20Full%20Stack%20%E2%80%A2%20QA%20%E2%80%A2%20Bots&descAlignY=62&descSize=17" width="100%" alt="Header Banner" />
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=282a36&height=220&section=header&text=Wander%20Silva&fontSize=42&fontColor=bd93f9&fontAlignY=38&desc=Solu%C3%A7%C3%B5es%20e%20Automa%C3%A7%C3%B5es%20com%20IA%20%7C%20Full%20Stack%20%E2%80%A2%20QA%20%E2%80%A2%20Bots&descAlignY=62&descSize=17" width="100%" alt="Header Banner" />
   </a>
+
+  <br/>
 
   <!-- Texto digitado animado -->
   <a href="https://wanderslv.github.io/portifolio/" target="_blank">
